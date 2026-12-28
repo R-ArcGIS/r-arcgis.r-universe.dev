@@ -34,9 +34,5 @@
     {
         "package": "arcgisenrich",
         "url": "https://github.com/r-arcgis/arcgisenrich"
-    },
-    {
-        "package": "s7x",
-        "url": "https://github.com/JosiahParry/s7x"
     }
 ]
