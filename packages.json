@@ -26,5 +26,13 @@
     {
         "package": "arcgisplaces",
         "url": "https://github.com/r-arcgis/arcgisplaces"
+    },
+    {
+        "package": "arcgisviz",
+        "url": "https://github.com/r-arcgis/arcgisviz"
+    },
+    {
+        "package": "arcgisenrich",
+        "url": "https://github.com/r-arcgis/arcgisenrich"
     }
 ]
